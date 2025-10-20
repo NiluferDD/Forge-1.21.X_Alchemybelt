@@ -19,7 +19,7 @@ public class ModCreativeModTabs {
                     .title(Component.translatable("creativetab.alchemybeltmod.alchemybelt_items"))
                     .displayItems((itemDisplayParameters, output) ->{
                         output.accept(ModItems.ALCHEMYBELT.get());
-                        output.accept(ModItems.ALCHEMYPOUCH.get());
+                        output.accept(ModItems.HERBPOUCH.get());
 
                     }).build());
 
