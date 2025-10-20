@@ -22,6 +22,9 @@ public class ModItems
     public static final RegistryObject<Item> INGREDIENTPOUCH = ITEMS.register("ingredient_pouch",
             ()-> new Item(new Item.Properties()));
 
+    public static final RegistryObject<Item> MINERSPOUCH = ITEMS.register("miners_pouch",
+            () -> new Item(new Item.Properties()));
+
 
 
 

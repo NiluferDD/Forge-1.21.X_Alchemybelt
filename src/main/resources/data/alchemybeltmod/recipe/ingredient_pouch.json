@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": { "item": "minecraft:string"},
+    "E": { "item": "minecraft:spider_eye"},
+    "L": { "item": "minecraft:leather"}
+  },
+  "pattern": [
+    " S ",
+    "LEL",
+    " L "
+  ],
+  "result": {
+    "count": 1,
+    "id": "alchemybeltmod:ingredient_pouch"
+  }
+}

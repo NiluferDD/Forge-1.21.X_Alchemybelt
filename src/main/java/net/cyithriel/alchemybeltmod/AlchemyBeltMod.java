@@ -64,6 +64,7 @@ public class AlchemyBeltMod {
             event.accept(ModItems.ALCHEMYBELT);
             event.accept(ModItems.HERBPOUCH);
             event.accept(ModItems.INGREDIENTPOUCH);
+            event.accept(ModItems.MINERSPOUCH);
         }
 
 

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": { "item": "minecraft:string"},
+    "X": { "item": "minecraft:lapis_lazuli"},
+    "L": { "item": "minecraft:leather"}
+  },
+  "pattern": [
+    " S ",
+    "LXL",
+    " L "
+  ],
+  "result": {
+    "count": 1,
+    "id": "alchemybeltmod:miners_pouch"
+  }
+}

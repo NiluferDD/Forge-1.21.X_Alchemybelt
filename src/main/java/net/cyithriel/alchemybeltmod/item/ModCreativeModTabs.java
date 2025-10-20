@@ -21,6 +21,7 @@ public class ModCreativeModTabs {
                         output.accept(ModItems.ALCHEMYBELT.get());
                         output.accept(ModItems.HERBPOUCH.get());
                         output.accept(ModItems.INGREDIENTPOUCH.get());
+                        output.accept(ModItems.MINERSPOUCH.get());
 
                     }).build());
 
