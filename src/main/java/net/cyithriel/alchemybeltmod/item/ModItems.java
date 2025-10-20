@@ -16,7 +16,7 @@ public class ModItems
     public static final RegistryObject<Item> ALCHEMYBELT = ITEMS.register("alchemybelt",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> HERBPOUCH = ITEMS.register("herb_pouch",
+    public static final RegistryObject<Item> HERBPOUCH = ITEMS.register("herbpouch",
             () -> new Item(new Item.Properties()));
 
 
