@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": { "item": "minecraft:string"},
+    "P": { "item": "minecraft:poppy"},
+    "L": { "item": "minecraft:leather"}
+  },
+  "pattern": [
+    " S ",
+    "LPL",
+    " L "
+  ],
+  "result": {
+    "count": 1,
+    "id": "alchemybeltmod:herb_pouch"
+  }
+}
