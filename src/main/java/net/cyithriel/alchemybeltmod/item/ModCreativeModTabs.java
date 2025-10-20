@@ -20,6 +20,7 @@ public class ModCreativeModTabs {
                     .displayItems((itemDisplayParameters, output) ->{
                         output.accept(ModItems.ALCHEMYBELT.get());
                         output.accept(ModItems.HERBPOUCH.get());
+                        output.accept(ModItems.INGREDIENTPOUCH.get());
 
                     }).build());
 

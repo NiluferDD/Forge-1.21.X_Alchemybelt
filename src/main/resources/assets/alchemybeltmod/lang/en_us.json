@@ -1,6 +1,7 @@
 {
   "item.alchemybeltmod.alchemybelt": "Alchemy Belt",
-  "item.alchemybeltmod.herbpouch": "Herb Pouch",
+  "item.alchemybeltmod.herb_pouch": "Herb Pouch",
+  "item.alchemybeltmod.ingredient_pouch": "Ingredient Pouch",
 
   "creativetab.alchemybeltmod.alchemybelt_items": "Alchemy Belt"
 }

@@ -63,6 +63,7 @@ public class AlchemyBeltMod {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.ALCHEMYBELT);
             event.accept(ModItems.HERBPOUCH);
+            event.accept(ModItems.INGREDIENTPOUCH);
         }
 
 
